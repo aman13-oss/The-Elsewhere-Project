@@ -1,0 +1,24 @@
+The Visitor
+
+Hey! I'm Aman Kumar, a second-year Computer Science
+and Engineering student at PW Institute of Innovation.
+I enjoy programming, AI/ML, web development, and
+contributing to open-source projects.
+
+The Player
+
+My favourite game is Free Fire.
+I don't have a particular favourite gameplay mechanic,
+composer, or video game soundtrack.
+
+The Future
+
+There isn't any particular upcoming game that
+I'm currently looking forward to.
+
+The Unexplained
+
+Apart from programming, I enjoy watching anime,
+especially Attack on Titan. I like exploring new
+technologies, building projects, and learning
+through open-source contributions.
